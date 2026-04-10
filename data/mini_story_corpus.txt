@@ -1,0 +1,34 @@
+we are building a tiny language model from scratch.
+the goal is not scale first. the goal is understanding.
+
+a model learns by seeing many examples of text and trying to predict what comes next.
+if it predicts badly, gradient descent nudges the parameters toward better behavior.
+if it predicts well, the loss gets smaller.
+
+small models are useful because they let us inspect every stage of the pipeline.
+we can watch tokenization, batching, attention, optimization, and generation without getting lost.
+
+tokenization decides how the model sees text.
+character tokenization is simple and transparent, but sequences become long.
+word tokenization is compact, but it struggles with unseen words.
+subword tokenization sits in the middle and is often a practical compromise.
+
+attention lets each position look back at earlier positions.
+instead of using one fixed rule for context, the model can learn which earlier tokens matter.
+that flexibility is one of the reasons transformers work so well.
+
+training also needs discipline.
+we should compare train loss and validation loss.
+we should save checkpoints.
+we should inspect generated samples.
+we should change one variable at a time and notice what actually improves.
+
+the point of this journey is not just to finish a script.
+the point is to build intuition.
+when the model behaves strangely, we want to know where to look.
+when a change helps, we want to know why.
+
+over time, the same ideas scale up.
+larger datasets, wider models, better tokenizers, and longer training runs all matter.
+but the core loop stays familiar:
+encode text, predict the next token, compute loss, update weights, and sample again.

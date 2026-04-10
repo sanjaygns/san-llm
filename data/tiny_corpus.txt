@@ -1,0 +1,6 @@
+we build small models to understand big ideas.
+language models learn to predict the next token.
+tiny systems are easier to inspect, debug, and improve.
+if we can train a small model, we can understand a larger one better.
+practice matters more than mystery.
+curiosity, iteration, and measurement turn confusion into understanding.
